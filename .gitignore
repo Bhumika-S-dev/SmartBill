@@ -1,0 +1,22 @@
+# Build outputs & dependencies
+smartbill-backend/target/
+smartbill-frontend/node_modules/
+smartbill-frontend/dist/
+
+# Local runtime tools & database data (too large / machine-specific)
+tools/
+data/
+*.log
+
+# Environment / secrets / temp scripts
+.env
+.env.local
+login_test.bat
+start-backend-helper.bat
+
+# IDE & OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
